@@ -20,7 +20,7 @@ export const GuaranteeSection: React.FC = () => {
 
         {/* Description */}
         <p className="text-base sm:text-lg text-[#2B4B70] leading-relaxed max-w-2xl mx-auto">
-          Você pode acessar o material e conhecer o conteúdo com tranquilidade. Se dentro do prazo de 7 dias você decidir que o material não é adequado para você, poderá solicitar o reembolso conforme as condições da garantia da Hotmart.
+          Você pode acessar o material e conhecer o conteúdo com tranquilidade. Se dentro do prazo de 7 dias você decidir que o material não é adequado para você, poderá solicitar o reembolso conforme as condições da garantia da Kiwify.
         </p>
       </div>
     </section>

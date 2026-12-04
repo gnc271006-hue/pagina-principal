@@ -6,23 +6,23 @@ export const ProblemSection: React.FC = () => {
   const situations = [
     {
       icon: Sunrise,
-      title: 'Noites que parecem não descansar',
-      text: 'Acordar com a sensação de que a noite não foi tranquila, sentindo cansaço matinal e falta de disposição durante o dia.'
+      title: 'Acordar mais cansado do que foi dormir',
+      text: 'Passar 7 ou 8 horas na cama, mas levantar sem energia, irritado e com a garganta seca por causa das noites mal dormidas.'
     },
     {
       icon: Users2,
-      title: 'Impacto em quem dorme por perto',
-      text: 'Perceber que o barulho do ronco incomoda quem divide o mesmo ambiente ou o mesmo quarto, gerando desconforto mútuo.'
+      title: 'Clima pesado e desconforto no quarto',
+      text: 'Cotoveladas na madrugada, alguém indo dormir no sofá ou a culpa constante de atrapalhar o sono de quem você ama.'
     },
     {
       icon: Clock3,
-      title: 'Dificuldade com a rotina noturna',
-      text: 'Ter dificuldade para manter horários e práticas organizadas antes de dormir, sem um roteiro simples para seguir.'
+      title: 'Vergonha de dormir fora de casa',
+      text: 'Evitar viagens com amigos, visitas a parentes ou dividir quarto pelo medo de virar motivo de piada por causa do barulho.'
     },
     {
       icon: Compass,
-      title: 'Desejo de compreender os próprios hábitos',
-      text: 'Querer entender melhor os fatores do dia a dia relacionados ao próprio ronco e buscar formas naturais de autocuidado.'
+      title: 'Dinheiro gasto com soluções temporárias',
+      text: 'Fitas nasais, travesseiros caros e sprays que prometem alívio imediato, mas não fortalecem a musculatura da garganta.'
     }
   ];
 
@@ -32,10 +32,11 @@ export const ProblemSection: React.FC = () => {
         {/* Section Title */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#142B4A] tracking-tight leading-[1.48]">
-            O ronco pode <HandDrawnHighlight>afetar muito mais</HandDrawnHighlight> do que o silêncio durante a noite
+            O ronco não rouba apenas o silêncio. Ele{' '}
+            <HandDrawnHighlight>rouba a sua energia e a paz do quarto.</HandDrawnHighlight>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#2B4B70] leading-relaxed">
-            Pequenos detalhes na rotina e a forma como cuidamos do corpo antes de deitar têm papel fundamental na qualidade do nosso descanso.
+            Pequenos ajustes na musculatura antes de dormir fazem toda a diferença entre uma noite agitada e um descanso profundo e silencioso.
           </p>
         </div>
 

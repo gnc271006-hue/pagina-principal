@@ -1,20 +1,14 @@
 import React from 'react';
-import { Moon, AlertCircle } from 'lucide-react';
+import { Moon } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#080F1D] text-slate-300 py-12 text-xs">
-      <div className="max-w-5xl mx-auto px-4 space-y-8">
-        {/* Medical disclaimer */}
-        <div className="bg-[#142B4A]/50 border border-white/10 rounded-2xl p-6 text-slate-200 space-y-2">
-          <div className="flex items-center gap-2 text-[#E9B95A] font-bold text-xs uppercase tracking-wider">
-            <AlertCircle className="w-4 h-4" />
-            <span>Aviso Legal e Educativo</span>
-          </div>
-          <p className="leading-relaxed text-[11px] sm:text-xs text-slate-200">
-            O material digital <strong>Exercícios para Reduzir o Ronco</strong> tem finalidade exclusivamente informativa e educativa, focando na observação de hábitos da rotina noturna e práticas orofaríngeas. Os exercícios apresentados não garantem a eliminação ou redução do ronco e não substituem diagnóstico, acompanhamento ou orientação de médicos otorrinolaringologistas, especialistas em medicina do sono ou fonoaudiólogos. Em casos de sonolência excessiva durante o dia, engasgos noturnos ou pausas respiratórias percebidas, consulte sempre um profissional de saúde qualificado.
-          </p>
-        </div>
+    <footer className="bg-[#080F1D] text-slate-300 py-10 text-xs">
+      <div className="max-w-5xl mx-auto px-4 space-y-6">
+        {/* Short compliance line */}
+        <p className="text-[11px] sm:text-xs text-slate-300 text-center leading-relaxed">
+          Material digital de caráter educativo e informativo. Este produto não substitui orientação ou acompanhamento médico.
+        </p>
 
         {/* Brand and Links */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6 pt-4 border-t border-white/10">
@@ -30,7 +24,7 @@ export const Footer: React.FC = () => {
           <div className="text-center sm:text-right text-slate-300 text-xs space-y-1">
             <p>Todos os direitos reservados.</p>
             <p className="text-[11px] text-slate-300">
-              Pagamentos processados com segurança pela plataforma Hotmart.
+              Pagamentos processados com segurança pela plataforma Kiwify.
             </p>
           </div>
         </div>

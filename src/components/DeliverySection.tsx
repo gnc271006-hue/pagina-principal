@@ -13,7 +13,7 @@ export const DeliverySection: React.FC = () => {
     {
       num: 'Etapa 2',
       title: 'Receba o acesso por e-mail',
-      desc: 'Você receberá as orientações de acesso ao material digital no e-mail utilizado na compra, conforme o fluxo de entrega da Hotmart.',
+      desc: 'Você receberá as orientações de acesso ao material digital no e-mail utilizado na compra, conforme o fluxo de entrega da Kiwify.',
       icon: MailCheck
     },
     {
@@ -33,7 +33,7 @@ export const DeliverySection: React.FC = () => {
             Como você recebe seu material?
           </h2>
           <p className="mt-3 text-[#2B4B70] text-base">
-            O processo de entrega é 100% digital, prático e intermediado com segurança pela Hotmart.
+            O processo de entrega é 100% digital, prático e intermediado com segurança pela Kiwify.
           </p>
         </div>
 

@@ -6,22 +6,22 @@ export const ProductPresentationSection: React.FC = () => {
   const points = [
     {
       title: '9 Exercícios em Mapas Mentais',
-      desc: 'Mapas visuais passo a passo para consultar facilmente durante a prática de cada movimento.',
+      desc: 'Movimentos ilustrados passo a passo para você bater o olho e praticar com facilidade.',
       icon: Layers
     },
     {
       title: '1 Dica Extra Ilustrada',
-      desc: 'Orientação complementar focada em massagem suave e relaxamento da região do pescoço.',
+      desc: 'Técnica de massagem suave na região do pescoço para aliviar a tensão antes de deitar.',
       icon: Sparkles
     },
     {
-      title: 'Instruções e Orientações Organizadas',
-      desc: 'Didática clara com setas indicativas e linguagem acessível para facilitar o entendimento.',
+      title: 'Instruções Diretas e Visuais',
+      desc: 'Didática clara com setas indicativas mostrando exatamente como posicionar a língua e o palato.',
       icon: ListOrdered
     },
     {
-      title: 'PDF Complementar com Informações',
-      desc: 'Material de apoio explicando os aspectos do ronco e o funcionamento da via aérea superior.',
+      title: 'PDF Complementar Explicativo',
+      desc: 'Entenda de forma simples o que acontece na sua garganta à noite e quais hábitos pioram o ronco.',
       icon: FileText
     }
   ];
@@ -32,10 +32,10 @@ export const ProductPresentationSection: React.FC = () => {
         {/* Title */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#142B4A] tracking-tight leading-[1.48]">
-            <HandDrawnHighlight>Conheça o material Exercícios para Reduzir o Ronco</HandDrawnHighlight>
+            <HandDrawnHighlight>Por que exercícios simples funcionam onde os acessórios falham?</HandDrawnHighlight>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#2B4B70] leading-relaxed">
-            Desenvolvido em formato de <strong>mapas mentais ilustrados</strong>, o material é o conteúdo principal da proposta — organizado para que você possa consultar e acompanhar cada movimento com facilidade e segurança.
+            Assim como qualquer músculo do corpo, a língua e o palato perdem firmeza e relaxam demais durante o sono, vibrando e causando o barulho. Com este guia ilustrado, você fortalece essa região de forma simples e guiada.
           </p>
         </div>
 
@@ -45,15 +45,15 @@ export const ProductPresentationSection: React.FC = () => {
             <Clock className="w-6 h-6 text-[#E9B95A]" />
           </div>
           <h3 className="text-xl sm:text-2xl font-black text-[#142B4A] tracking-tight">
-            “Uma rotina de aproximadamente 10 minutos por dia.”
+            “Apenas 10 minutos por dia antes de dormir para fortalecer a via aérea.”
           </h3>
           <p className="text-sm sm:text-base text-[#2B4B70] mt-2 max-w-xl mx-auto">
-            Exercícios práticos pensados para se encaixarem de forma leve antes de deitar ou no momento mais conveniente do seu dia.
+            Práticas rápidas e ilustradas para fazer na cama ou no sofá, sem aparelhos desconfortáveis e sem remédios.
           </p>
         </div>
 
         {/* 4 Feature Points Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {points.map((pt, i) => {
             const Icon = pt.icon;
             return (
@@ -77,11 +77,6 @@ export const ProductPresentationSection: React.FC = () => {
             );
           })}
         </div>
-
-        {/* Discreet Notice Note (no quotes, no italic, with "Aviso:" label) */}
-        <p className="text-xs text-[#334155] leading-relaxed max-w-3xl mx-auto text-center">
-          <strong className="font-semibold text-[#142B4A]">Aviso:</strong> Com a prática regular, algumas pessoas relatam perceber melhoras no ronco em poucos dias ou semanas. Os resultados variam de pessoa para pessoa e não há garantia de redução do ronco.
-        </p>
       </div>
     </section>
   );

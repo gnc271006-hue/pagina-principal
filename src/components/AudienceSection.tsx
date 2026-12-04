@@ -6,17 +6,17 @@ export const AudienceSection: React.FC = () => {
     {
       icon: User,
       title: 'Para quem ronca',
-      desc: 'Para pessoas que desejam conhecer exercícios e observar melhor seus hábitos relacionados ao ronco.'
+      desc: 'Para quem quer fortalecer a musculatura da língua e da garganta de forma natural e voltar a ter noites silenciosas.'
     },
     {
       icon: BedDouble,
       title: 'Para quem divide o quarto',
-      desc: 'Para quem convive com alguém que ronca e deseja conhecer práticas que podem ser incluídas na rotina.'
+      desc: 'Para quem não aguenta mais perder noites de sono com o barulho ao lado e quer uma solução prática para apresentar.'
     },
     {
       icon: HeartHandshake,
       title: 'Para casais',
-      desc: 'Para casais que desejam buscar uma rotina noturna mais organizada e compreender melhor essa situação.'
+      desc: 'Para casais que querem devolver a paz, o silêncio e a qualidade do descanso para dentro do quarto.'
     }
   ];
 

@@ -23,19 +23,19 @@ export const FaqSection: React.FC = () => {
     },
     {
       q: '5. Como funciona a garantia?',
-      a: 'A compra conta com garantia de 7 dias, conforme as condições da Hotmart. Se desejar solicitar o reembolso dentro desse prazo, poderá utilizar os canais disponibilizados pela plataforma.'
+      a: 'A compra conta com garantia de 7 dias, conforme as condições da Kiwify. Se desejar solicitar o reembolso dentro desse prazo, poderá utilizar os canais disponibilizados pela plataforma.'
     },
     {
       q: '6. Como faço para acessar o material?',
-      a: 'Após a confirmação do pagamento, as instruções de acesso serão encaminhadas conforme o processo de entrega da Hotmart.'
+      a: 'Após a confirmação do pagamento, as instruções de acesso serão encaminhadas conforme o processo de entrega da Kiwify.'
     },
     {
       q: '7. E se eu não receber o e-mail?',
-      a: 'Verifique a caixa de spam, lixo eletrônico e promoções. Se ainda não encontrar, consulte o suporte da Hotmart.'
+      a: 'Verifique a caixa de spam, lixo eletrônico e promoções. Se ainda não encontrar, consulte o suporte da Kiwify.'
     },
     {
       q: '8. A compra é segura?',
-      a: 'O pagamento é realizado pelo ambiente de checkout da Hotmart, que processa a transação.'
+      a: 'O pagamento é realizado pelo ambiente de checkout da Kiwify, que processa a transação.'
     }
   ];
 
