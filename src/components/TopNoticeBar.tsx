@@ -6,7 +6,7 @@ export const TopNoticeBar: React.FC = () => {
       <div className="max-w-4xl mx-auto flex items-center justify-center">
         <p className="text-[11px] sm:text-[13px] font-semibold tracking-wide text-white whitespace-nowrap">
           Essa oferta vai se encerrar no dia{' '}
-          <strong className="font-bold underline underline-offset-2">30/11/2026</strong>
+          <strong className="font-bold underline underline-offset-2">20/12/2026</strong>
         </p>
       </div>
     </div>
